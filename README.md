@@ -1,4 +1,4 @@
-Equipo. Chikawos
+Equipo. Chiikawos
 
 Gamboa Ostiguin Celia Ahimee
 
