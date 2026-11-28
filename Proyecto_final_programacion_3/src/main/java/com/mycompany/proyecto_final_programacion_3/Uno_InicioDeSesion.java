@@ -5,6 +5,7 @@
 package com.mycompany.proyecto_final_programacion_3;
 
 import java.awt.Image;
+import java.net.URL;
 import java.util.regex.Pattern;
 import javax.swing.ImageIcon;
 import javax.swing.JOptionPane;
@@ -25,6 +26,10 @@ public class Uno_InicioDeSesion extends javax.swing.JFrame {
         setLocationRelativeTo(null);
         setResizable(false);
         setTitle("Registro de usuario");
+        URL iconoURL =  getClass().getResource("/imagenes/Logo_1.PNG");
+        if (iconoURL != null) {
+            setIconImage(new ImageIcon(iconoURL).getImage());
+        }
          
     }
     
