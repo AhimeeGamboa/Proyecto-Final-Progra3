@@ -45,20 +45,26 @@ public class Uno_InicioDeSesion extends javax.swing.JFrame {
     /**
      * Método de verificación
      */
-    private void Verificacion(){
+    public void Verificacion(){
         String usuario = txtUsuario.getText();
         String contrasena = new String(pswContrasena.getPassword());
         
-        if (!PATRON_USUARIO.matcher(usuario).matches()) {
-            JOptionPane.showMessageDialog( this, "Ingrese su usuario usando solo letras del abecedario", "El usuario ingresado es invalido", JOptionPane.WARNING_MESSAGE);
-            return;
-        }
         
-        if (!PATRON_CONTRASENA.matcher(contrasena).matches()){
-            JOptionPane.showMessageDialog(this, "Ingrese una contrasena con por lo menos una letra mayuscula y un numero","Contrasena invalida", JOptionPane.WARNING_MESSAGE);
-            return;
-        }
-    }
+            if (!PATRON_USUARIO.matcher(usuario).matches()) {
+                JOptionPane.showMessageDialog( this, "Ingrese su usuario usando solo letras del abecedario", "El usuario ingresado es invalido", JOptionPane.WARNING_MESSAGE);
+                return;
+            }
+
+            if(!PATRON_CONTRASENA.matcher(contrasena).matches()){
+                JOptionPane.showMessageDialog(this, "Ingrese una contrasena con por lo menos una letra mayuscula y un numero","Contrasena invalida", JOptionPane.WARNING_MESSAGE);
+                return;
+            }
+               
+            Dos_tiendamain ventana = new Dos_tiendamain();
+            ventana.setVisible(true);
+
+            dispose(); 
+}
     
     /**
      * This method is called from within the constructor to initialize the form.
@@ -211,8 +217,7 @@ public class Uno_InicioDeSesion extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void btnRegistroActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnRegistroActionPerformed
-        // TODO add your handling code here:
-        Verificacion();
+        Verificacion();          
     }//GEN-LAST:event_btnRegistroActionPerformed
 
     /**

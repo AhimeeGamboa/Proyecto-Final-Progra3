@@ -4,8 +4,11 @@
  */
 package com.mycompany.proyecto_final_programacion_3;
 
+import Clases.Canasta;
+import Clases.Fruta;
 import java.net.URL;
 import javax.swing.ImageIcon;
+
 
 /**
  *
@@ -14,7 +17,17 @@ import javax.swing.ImageIcon;
 public class Tres_canasta extends javax.swing.JFrame {
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Tres_canasta.class.getName());
-
+    private Canasta miCanasta;
+    
+    private void cargarListaVisual() {
+        if (this.miCanasta != null) {   
+        javax.swing.DefaultListModel modelo = new javax.swing.DefaultListModel();
+        for (Fruta f : miCanasta.getLista()) {
+            modelo.addElement(f.toString()); 
+        }
+        lstCompras.setModel(modelo);
+    }
+    }
     /**
      * Creates new form Tres_canasta
      */

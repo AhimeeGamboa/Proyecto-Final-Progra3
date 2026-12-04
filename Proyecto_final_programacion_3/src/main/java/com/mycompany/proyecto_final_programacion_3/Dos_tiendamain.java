@@ -4,6 +4,7 @@
  */
 package com.mycompany.proyecto_final_programacion_3;
 
+import Clases.Canasta;
 import java.net.URL;
 import javax.swing.ImageIcon;
 
@@ -14,7 +15,8 @@ import javax.swing.ImageIcon;
 public class Dos_tiendamain extends javax.swing.JFrame {
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Dos_tiendamain.class.getName());
-
+    
+    private Canasta miCanasta = new Canasta();
     /**
      * Creates new form Dos_tiendamain
      */
@@ -64,6 +66,7 @@ public class Dos_tiendamain extends javax.swing.JFrame {
         jLabel1.setText("tienda de frutas");
 
         btnUsuario.setText("usuario");
+        btnUsuario.addActionListener(this::btnUsuarioActionPerformed);
 
         jLabel2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/Logo_1.PNG"))); // NOI18N
         jLabel2.setText("jLabel2");
@@ -149,6 +152,7 @@ public class Dos_tiendamain extends javax.swing.JFrame {
         jPanel5.setBackground(new java.awt.Color(239, 204, 96));
 
         jButton3.setText("Mira tu canasta");
+        jButton3.addActionListener(this::jButton3ActionPerformed);
 
         jLabel5.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/sandia.jpg"))); // NOI18N
 
@@ -216,6 +220,16 @@ public class Dos_tiendamain extends javax.swing.JFrame {
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
+
+    private void jButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ActionPerformed
+        Tres_canasta ventana = new Tres_canasta();
+        ventana.setVisible(true);
+    }//GEN-LAST:event_jButton3ActionPerformed
+
+    private void btnUsuarioActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnUsuarioActionPerformed
+        D_Uno_usuario ventana = new D_Uno_usuario(this, true);
+        ventana.setVisible(true);
+    }//GEN-LAST:event_btnUsuarioActionPerformed
 
     /**
      * @param args the command line arguments
