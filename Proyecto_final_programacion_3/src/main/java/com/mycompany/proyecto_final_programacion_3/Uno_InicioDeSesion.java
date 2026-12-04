@@ -37,7 +37,7 @@ public class Uno_InicioDeSesion extends javax.swing.JFrame {
    * Verificación con expresiones regulares para registro de usuarios
    */
     private static final Pattern PATRON_USUARIO =
-        Pattern.compile("^[\\p{L}]+(?:[ '\\-][\\p{L}]+)+$");
+            Pattern.compile("^[\\p{L}]+(?:[ '\\-][\\p{L}]+)*$");
     
     private static final Pattern PATRON_CONTRASENA =
             Pattern.compile("^(?=.*[A-Z])(?=.*\\d).{8,}$");
