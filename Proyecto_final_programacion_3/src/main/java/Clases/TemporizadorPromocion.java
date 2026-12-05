@@ -6,6 +6,13 @@
 
 package Clases;
 
+/**
+ * Controla el tiempo de espera, la activación y la finalización
+ * de una promoción mediante un hilo de ejecución.
+ *
+ * @author celia
+ */
+
 public class TemporizadorPromocion extends Thread {
 
     private EstadoPromocion estado;

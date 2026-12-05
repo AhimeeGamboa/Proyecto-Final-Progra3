@@ -2,6 +2,12 @@ package Clases;
 
 import java.util.regex.Pattern;
 
+/**
+ * Contiene patrones y métodos para validar nombres, precios y carpetas.
+ *
+ * @author celia & Fernando
+ */
+
 public class Validador {
 
     public static final Pattern NOMBRE = Pattern.compile("^\\p{L}+(?:[ '\\-]\\p{L}+)*$");

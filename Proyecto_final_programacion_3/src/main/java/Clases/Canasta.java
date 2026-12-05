@@ -6,10 +6,13 @@ package Clases;
 
 import java.util.ArrayList;
 
-/**
- *
- * @author celia
- */
+//**
+// * Administra las frutas seleccionadas por el usuario,
+// * permitiendo agregarlas, eliminarlas y calcular el total.
+// *
+// * @author Celia & Fernando
+// **
+
 public class Canasta {
     private ArrayList<Fruta> lista;
 
@@ -25,6 +28,13 @@ public class Canasta {
         return lista;
     }
 
+        /**
+     * Calcula la suma de los precios de todas las frutas
+     * almacenadas en la canasta.
+     *
+     * @return importe total de la canasta
+     */
+    
     public double obtenerTotal() {
         double total = 0;
         for (Fruta f : lista) {

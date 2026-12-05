@@ -5,9 +5,12 @@
 package Clases;
 
 /**
+ * Representa al usuario dentro del sistema de gestión
+ * de la tienda de frutas.
  *
  * @author FERNS
  */
+
 public class Usuario {
     
 }

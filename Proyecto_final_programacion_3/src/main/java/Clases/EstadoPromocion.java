@@ -5,6 +5,13 @@
 
 package Clases;
 
+/**
+ * Almacena y controla el estado de una promoción,
+ * incluyendo su activación, duración y finalización.
+ *
+ * @author celia & Fernando
+ */ 
+
 public class EstadoPromocion {
 
     private boolean activa = false;

@@ -6,6 +6,12 @@ import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.nio.file.StandardCopyOption;
 
+/**
+ * Proporciona métodos para crear carpetas, copiar, mover y eliminar archivos.
+ *
+ * @author celia & Fernando
+ */
+
 public class AdministradorArchivos {
 
     public static void crearCarpeta(String ruta) throws IOException {

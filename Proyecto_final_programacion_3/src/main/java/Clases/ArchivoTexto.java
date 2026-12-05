@@ -9,6 +9,12 @@ import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * Permite exportar e importar información de frutas mediante archivos de texto.
+ *
+ * @author celia & Fernando 
+ */
+
 public class ArchivoTexto {
 
     public static void exportar(File destino, List<Fruta> frutas) throws IOException {

@@ -5,6 +5,8 @@
 package Clases;
 
 /**
+ * Representa una fruta especial que hereda las características
+ * de Fruta y agrega información sobre su país de origen y temporada.
  *
  * @author celia
  */

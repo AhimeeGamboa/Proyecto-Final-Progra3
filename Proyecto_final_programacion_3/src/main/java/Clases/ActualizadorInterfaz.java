@@ -10,6 +10,13 @@ import javax.swing.JTextField;
 import javax.swing.SwingUtilities;
 import java.awt.Color;
 
+/**
+ * Actualiza visualmente el cronómetro de la promoción,
+ * mostrando el tiempo restante y los cambios de estado.
+ *
+ * @author celia & Fernando
+ */
+
 public class ActualizadorInterfaz implements Runnable {
 
     private JTextField cronometro;

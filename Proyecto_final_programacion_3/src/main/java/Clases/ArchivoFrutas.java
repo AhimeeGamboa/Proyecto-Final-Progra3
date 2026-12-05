@@ -8,6 +8,12 @@ import java.io.RandomAccessFile;
 import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * Administra el almacenamiento de frutas mediante archivos
+ * de acceso aleatorio, permitiendo realizar operaciones CRUD,
+ * consultas y respaldos de información.
+ */
+
 public class ArchivoFrutas {
 
     private static final int TAM_NOMBRE = 30;
