@@ -41,14 +41,10 @@ public class FrutasExoticas extends javax.swing.JDialog {
 
         jPanel2 = new javax.swing.JPanel();
         jPanel3 = new javax.swing.JPanel();
-        JMangosteen = new javax.swing.JButton();
+        JCanteloupe = new javax.swing.JButton();
         JRambutan = new javax.swing.JButton();
         JCarambola = new javax.swing.JButton();
         JPitahaya = new javax.swing.JButton();
-        jLabel16 = new javax.swing.JLabel();
-        jLabel17 = new javax.swing.JLabel();
-        jLabel18 = new javax.swing.JLabel();
-        jLabel19 = new javax.swing.JLabel();
         jLabel1 = new javax.swing.JLabel();
 
         javax.swing.GroupLayout jPanel2Layout = new javax.swing.GroupLayout(jPanel2);
@@ -66,8 +62,8 @@ public class FrutasExoticas extends javax.swing.JDialog {
 
         jPanel3.setBackground(new java.awt.Color(255, 255, 255));
 
-        JMangosteen.setText("Comprar");
-        JMangosteen.addActionListener(this::JMangosteenActionPerformed);
+        JCanteloupe.setText("Comprar");
+        JCanteloupe.addActionListener(this::JCanteloupeActionPerformed);
 
         JRambutan.setText("Comprar");
         JRambutan.addActionListener(this::JRambutanActionPerformed);
@@ -78,59 +74,30 @@ public class FrutasExoticas extends javax.swing.JDialog {
         JPitahaya.setText("Comprar");
         JPitahaya.addActionListener(this::JPitahayaActionPerformed);
 
-        jLabel16.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Interfaz/productos/carambolaX_80x80.png"))); // NOI18N
-
-        jLabel17.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Interfaz/productos/rambutanX_80x80.png"))); // NOI18N
-
-        jLabel18.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Interfaz/productos/mangosteenX_cropped.png"))); // NOI18N
-
-        jLabel19.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Interfaz/productos/pitahayaX.png"))); // NOI18N
-
         javax.swing.GroupLayout jPanel3Layout = new javax.swing.GroupLayout(jPanel3);
         jPanel3.setLayout(jPanel3Layout);
         jPanel3Layout.setHorizontalGroup(
             jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel3Layout.createSequentialGroup()
-                .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(jPanel3Layout.createSequentialGroup()
-                        .addGap(183, 183, 183)
-                        .addComponent(jLabel16)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 120, Short.MAX_VALUE)
-                        .addComponent(jLabel17, javax.swing.GroupLayout.PREFERRED_SIZE, 76, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(jPanel3Layout.createSequentialGroup()
-                        .addGap(19, 19, 19)
-                        .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(jLabel19)
-                            .addGroup(jPanel3Layout.createSequentialGroup()
-                                .addComponent(JPitahaya)
-                                .addGap(56, 56, 56)
-                                .addComponent(JCarambola)))
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 73, Short.MAX_VALUE)
-                        .addComponent(JRambutan)))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 20, Short.MAX_VALUE)
-                .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel3Layout.createSequentialGroup()
-                        .addComponent(jLabel18, javax.swing.GroupLayout.PREFERRED_SIZE, 76, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(63, 63, 63))
-                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel3Layout.createSequentialGroup()
-                        .addComponent(JMangosteen)
-                        .addGap(37, 37, 37))))
+                .addGap(19, 19, 19)
+                .addComponent(JPitahaya)
+                .addGap(56, 56, 56)
+                .addComponent(JCarambola)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 73, Short.MAX_VALUE)
+                .addComponent(JRambutan)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 45, Short.MAX_VALUE)
+                .addComponent(JCanteloupe)
+                .addGap(37, 37, 37))
         );
         jPanel3Layout.setVerticalGroup(
             jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel3Layout.createSequentialGroup()
-                .addGap(56, 56, 56)
-                .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(jLabel16)
-                    .addComponent(jLabel19)
-                    .addComponent(jLabel17)
-                    .addComponent(jLabel18))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 40, Short.MAX_VALUE)
+                .addContainerGap(96, Short.MAX_VALUE)
                 .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(JPitahaya, javax.swing.GroupLayout.PREFERRED_SIZE, 15, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(JCarambola, javax.swing.GroupLayout.PREFERRED_SIZE, 15, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(JRambutan, javax.swing.GroupLayout.PREFERRED_SIZE, 15, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(JMangosteen, javax.swing.GroupLayout.PREFERRED_SIZE, 15, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(JCanteloupe, javax.swing.GroupLayout.PREFERRED_SIZE, 15, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(34, 34, 34))
         );
 
@@ -177,11 +144,11 @@ public class FrutasExoticas extends javax.swing.JDialog {
         JOptionPane.showMessageDialog(this, "Rambután agregado");
     }//GEN-LAST:event_JRambutanActionPerformed
 
-    private void JMangosteenActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JMangosteenActionPerformed
+    private void JCanteloupeActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JCanteloupeActionPerformed
         FrutaExotica cantaloupe = new FrutaExotica(204, "Cantaloupe", 200.0, "Yahianation", "Primavera");
         miCanasta.agregarFruta(cantaloupe);
         JOptionPane.showMessageDialog(this, "Cantaloupe agregado");
-    }//GEN-LAST:event_JMangosteenActionPerformed
+    }//GEN-LAST:event_JCanteloupeActionPerformed
 
     /**
      * @param args the command line arguments
@@ -208,15 +175,11 @@ public class FrutasExoticas extends javax.swing.JDialog {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton JCanteloupe;
     private javax.swing.JButton JCarambola;
-    private javax.swing.JButton JMangosteen;
     private javax.swing.JButton JPitahaya;
     private javax.swing.JButton JRambutan;
     private javax.swing.JLabel jLabel1;
-    private javax.swing.JLabel jLabel16;
-    private javax.swing.JLabel jLabel17;
-    private javax.swing.JLabel jLabel18;
-    private javax.swing.JLabel jLabel19;
     private javax.swing.JPanel jPanel2;
     private javax.swing.JPanel jPanel3;
     // End of variables declaration//GEN-END:variables

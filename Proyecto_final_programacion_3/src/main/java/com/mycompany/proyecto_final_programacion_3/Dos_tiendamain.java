@@ -46,13 +46,13 @@ public class Dos_tiendamain extends javax.swing.JFrame {
         btnUsuario = new javax.swing.JButton();
         jLabel2 = new javax.swing.JLabel();
         jPanel3 = new javax.swing.JPanel();
-        jButton1 = new javax.swing.JButton();
+        JFrutas = new javax.swing.JButton();
         jLabel3 = new javax.swing.JLabel();
         jPanel4 = new javax.swing.JPanel();
         jButton2 = new javax.swing.JButton();
         jLabel4 = new javax.swing.JLabel();
         jPanel5 = new javax.swing.JPanel();
-        jButton3 = new javax.swing.JButton();
+        JCanasta = new javax.swing.JButton();
         jLabel5 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
@@ -97,7 +97,8 @@ public class Dos_tiendamain extends javax.swing.JFrame {
 
         jPanel3.setBackground(new java.awt.Color(239, 204, 96));
 
-        jButton1.setText("Visita nuestro catálogo");
+        JFrutas.setText("Visita nuestro catálogo");
+        JFrutas.addActionListener(this::JFrutasActionPerformed);
 
         jLabel3.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/manzana.jpg"))); // NOI18N
 
@@ -108,7 +109,7 @@ public class Dos_tiendamain extends javax.swing.JFrame {
             .addGroup(jPanel3Layout.createSequentialGroup()
                 .addContainerGap()
                 .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(jButton1, javax.swing.GroupLayout.DEFAULT_SIZE, 193, Short.MAX_VALUE)
+                    .addComponent(JFrutas, javax.swing.GroupLayout.DEFAULT_SIZE, 193, Short.MAX_VALUE)
                     .addComponent(jLabel3, javax.swing.GroupLayout.PREFERRED_SIZE, 0, Short.MAX_VALUE))
                 .addContainerGap())
         );
@@ -116,7 +117,7 @@ public class Dos_tiendamain extends javax.swing.JFrame {
             jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel3Layout.createSequentialGroup()
                 .addContainerGap()
-                .addComponent(jButton1)
+                .addComponent(JFrutas)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(jLabel3, javax.swing.GroupLayout.PREFERRED_SIZE, 220, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
@@ -151,8 +152,8 @@ public class Dos_tiendamain extends javax.swing.JFrame {
 
         jPanel5.setBackground(new java.awt.Color(239, 204, 96));
 
-        jButton3.setText("Mira tu canasta");
-        jButton3.addActionListener(this::jButton3ActionPerformed);
+        JCanasta.setText("Mira tu canasta");
+        JCanasta.addActionListener(this::JCanastaActionPerformed);
 
         jLabel5.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/sandia.jpg"))); // NOI18N
 
@@ -163,7 +164,7 @@ public class Dos_tiendamain extends javax.swing.JFrame {
             .addGroup(jPanel5Layout.createSequentialGroup()
                 .addContainerGap()
                 .addGroup(jPanel5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(jButton3, javax.swing.GroupLayout.DEFAULT_SIZE, 193, Short.MAX_VALUE)
+                    .addComponent(JCanasta, javax.swing.GroupLayout.DEFAULT_SIZE, 193, Short.MAX_VALUE)
                     .addComponent(jLabel5, javax.swing.GroupLayout.PREFERRED_SIZE, 0, Short.MAX_VALUE))
                 .addContainerGap())
         );
@@ -171,7 +172,7 @@ public class Dos_tiendamain extends javax.swing.JFrame {
             jPanel5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel5Layout.createSequentialGroup()
                 .addContainerGap()
-                .addComponent(jButton3)
+                .addComponent(JCanasta)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(jLabel5, javax.swing.GroupLayout.PREFERRED_SIZE, 0, Short.MAX_VALUE)
                 .addContainerGap())
@@ -221,15 +222,20 @@ public class Dos_tiendamain extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void jButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ActionPerformed
+    private void JCanastaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JCanastaActionPerformed
         Tres_canasta ventana = new Tres_canasta();
         ventana.setVisible(true);
-    }//GEN-LAST:event_jButton3ActionPerformed
+    }//GEN-LAST:event_JCanastaActionPerformed
 
     private void btnUsuarioActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnUsuarioActionPerformed
         D_Uno_usuario ventana = new D_Uno_usuario(this, true);
         ventana.setVisible(true);
     }//GEN-LAST:event_btnUsuarioActionPerformed
+
+    private void JFrutasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JFrutasActionPerformed
+        Frutas ventana = new Frutas(this, true, miCanasta); 
+        ventana.setVisible(true);  
+    }//GEN-LAST:event_JFrutasActionPerformed
 
     /**
      * @param args the command line arguments
@@ -257,10 +263,10 @@ public class Dos_tiendamain extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton JCanasta;
+    private javax.swing.JButton JFrutas;
     private javax.swing.JButton btnUsuario;
-    private javax.swing.JButton jButton1;
     private javax.swing.JButton jButton2;
-    private javax.swing.JButton jButton3;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel3;
