@@ -83,6 +83,8 @@ public class Dos_tiendamain extends javax.swing.JFrame {
         btnUsuario = new javax.swing.JButton();
         jLabel2 = new javax.swing.JLabel();
         txtCronometro = new javax.swing.JTextField();
+        JProductos = new javax.swing.JButton();
+        JArchivos = new javax.swing.JButton();
         jPanel3 = new javax.swing.JPanel();
         JFrutas = new javax.swing.JButton();
         jLabel3 = new javax.swing.JLabel();
@@ -109,6 +111,12 @@ public class Dos_tiendamain extends javax.swing.JFrame {
         jLabel2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/Logo_1.PNG"))); // NOI18N
         jLabel2.setText("jLabel2");
 
+        JProductos.setText("productos");
+        JProductos.addActionListener(this::JProductosActionPerformed);
+
+        JArchivos.setText("archivos");
+        JArchivos.addActionListener(this::JArchivosActionPerformed);
+
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
         jPanel1Layout.setHorizontalGroup(
@@ -116,6 +124,10 @@ public class Dos_tiendamain extends javax.swing.JFrame {
             .addGroup(jPanel1Layout.createSequentialGroup()
                 .addGap(28, 28, 28)
                 .addComponent(jLabel1)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(JProductos)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(JArchivos)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addComponent(txtCronometro, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
@@ -132,7 +144,9 @@ public class Dos_tiendamain extends javax.swing.JFrame {
                     .addComponent(jLabel1)
                     .addComponent(btnUsuario)
                     .addComponent(jLabel2)
-                    .addComponent(txtCronometro, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(txtCronometro, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(JProductos)
+                    .addComponent(JArchivos))
                 .addGap(20, 20, 20))
         );
 
@@ -286,6 +300,16 @@ public class Dos_tiendamain extends javax.swing.JFrame {
         ventana.setVisible(true); 
     }//GEN-LAST:event_jButton2ActionPerformed
 
+    private void JProductosActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JProductosActionPerformed
+        Cuatro_productos ventana = new Cuatro_productos(); 
+        ventana.setVisible(true);
+    }//GEN-LAST:event_JProductosActionPerformed
+
+    private void JArchivosActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JArchivosActionPerformed
+        Cinco_archivos ventana = new Cinco_archivos(); 
+        ventana.setVisible(true);
+    }//GEN-LAST:event_JArchivosActionPerformed
+
     /**
      * @param args the command line arguments
      */
@@ -312,8 +336,10 @@ public class Dos_tiendamain extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton JArchivos;
     private javax.swing.JButton JCanasta;
     private javax.swing.JButton JFrutas;
+    private javax.swing.JButton JProductos;
     private javax.swing.JButton btnUsuario;
     private javax.swing.JButton jButton2;
     private javax.swing.JLabel jLabel1;

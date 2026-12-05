@@ -8,11 +8,11 @@ package Clases;
  *
  * @author celia
  */
-    public class FrutaExotica extends Fruta {
+    public class FrutaEspecial extends Fruta {
         private String pais;
         private String temporada;
 
-        public FrutaExotica(int id, String nombre, double precio, String pais, String temporada) {
+        public FrutaEspecial(int id, String nombre, double precio, String pais, String temporada) {
             
             super(id, nombre, precio); 
             this.pais = pais;

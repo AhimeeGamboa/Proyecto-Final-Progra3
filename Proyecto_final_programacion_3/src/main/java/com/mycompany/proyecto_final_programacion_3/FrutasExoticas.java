@@ -5,7 +5,7 @@
 package com.mycompany.proyecto_final_programacion_3;
 
 import Clases.Canasta;
-import Clases.FrutaExotica;
+import Clases.FrutaEspecial;
 import javax.swing.JOptionPane;
 
 /**
@@ -140,25 +140,25 @@ public class FrutasExoticas extends javax.swing.JDialog {
     }// </editor-fold>//GEN-END:initComponents
 
     private void JPitahayaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JPitahayaActionPerformed
-        FrutaExotica pitahaya = new FrutaExotica(201, "Pitahaya", 120.0, "México", "Verano");
+        FrutaEspecial pitahaya = new FrutaEspecial(201, "Pitahaya", 120.0, "México", "Verano");
         miCanasta.agregarFruta(pitahaya);
         JOptionPane.showMessageDialog(this, "Pitahaya agregada a la canasta");
     }//GEN-LAST:event_JPitahayaActionPerformed
 
     private void JCarambolaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JCarambolaActionPerformed
-        FrutaExotica carambola = new FrutaExotica(202, "Carambola", 95.0, "Brasil", "Otoño");
+        FrutaEspecial carambola = new FrutaEspecial(202, "Carambola", 95.0, "Brasil", "Otoño");
         miCanasta.agregarFruta(carambola);
         JOptionPane.showMessageDialog(this, "Carambola agregada");
     }//GEN-LAST:event_JCarambolaActionPerformed
 
     private void JRambutanActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JRambutanActionPerformed
-        FrutaExotica rambutan = new FrutaExotica(203, "Rambután", 150.0, "Tailandia", "Todo el año");
+        FrutaEspecial rambutan = new FrutaEspecial(203, "Rambután", 150.0, "Tailandia", "Todo el año");
         miCanasta.agregarFruta(rambutan);
         JOptionPane.showMessageDialog(this, "Rambután agregado");
     }//GEN-LAST:event_JRambutanActionPerformed
 
     private void JCanteloupeActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JCanteloupeActionPerformed
-        FrutaExotica cantaloupe = new FrutaExotica(204, "Cantaloupe", 200.0, "Yahianation", "Primavera");
+        FrutaEspecial cantaloupe = new FrutaEspecial(204, "Cantaloupe", 200.0, "Yahianation", "Primavera");
         miCanasta.agregarFruta(cantaloupe);
         JOptionPane.showMessageDialog(this, "Cantaloupe agregado");
     }//GEN-LAST:event_JCanteloupeActionPerformed
