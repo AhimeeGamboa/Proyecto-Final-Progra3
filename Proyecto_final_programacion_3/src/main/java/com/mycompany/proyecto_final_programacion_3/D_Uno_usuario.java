@@ -4,6 +4,8 @@
  */
 package com.mycompany.proyecto_final_programacion_3;
 import com.mycompany.proyecto_final_programacion_3.Uno_InicioDeSesion;
+import java.net.URL;
+import javax.swing.ImageIcon;
 /**
  *
  * @author celia
@@ -21,6 +23,9 @@ public class D_Uno_usuario extends javax.swing.JDialog {
         setLocationRelativeTo(null);
         setResizable(false);
         USERName.setText(usuario);
+        URL iconoURL =  getClass().getResource("/imagenes/Logo_1.PNG");
+        if (iconoURL != null) {
+            setIconImage(new ImageIcon(iconoURL).getImage());}
     }
     /**
      * This method is called from within the constructor to initialize the form.

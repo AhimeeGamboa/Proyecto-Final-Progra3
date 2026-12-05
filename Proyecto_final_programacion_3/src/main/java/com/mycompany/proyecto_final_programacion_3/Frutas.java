@@ -6,6 +6,8 @@ package com.mycompany.proyecto_final_programacion_3;
 
 import Clases.Canasta;
 import Clases.Fruta;
+import java.net.URL;
+import javax.swing.ImageIcon;
 import javax.swing.JOptionPane;
 
 /**
@@ -26,6 +28,9 @@ public class Frutas extends javax.swing.JDialog {
         this.miCanasta = canastaRecibida;
         setLocationRelativeTo(parent);
         setTitle("Catálogo");
+        URL iconoURL =  getClass().getResource("/imagenes/Logo_1.PNG");
+        if (iconoURL != null) {
+            setIconImage(new ImageIcon(iconoURL).getImage());}
     }
     private Fruta buscarEnInventario(String nombre) {
     switch (nombre.toLowerCase()) {

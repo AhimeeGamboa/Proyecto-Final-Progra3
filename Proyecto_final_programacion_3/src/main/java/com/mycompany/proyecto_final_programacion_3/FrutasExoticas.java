@@ -6,6 +6,8 @@ package com.mycompany.proyecto_final_programacion_3;
 
 import Clases.Canasta;
 import Clases.FrutaEspecial;
+import java.net.URL;
+import javax.swing.ImageIcon;
 import javax.swing.JOptionPane;
 
 /**
@@ -26,6 +28,9 @@ public class FrutasExoticas extends javax.swing.JDialog {
         initComponents();
         setLocationRelativeTo(null);
         setTitle("Frutas especiales");
+        URL iconoURL =  getClass().getResource("/imagenes/Logo_1.PNG");
+        if (iconoURL != null) {
+            setIconImage(new ImageIcon(iconoURL).getImage());}
         
         this.miCanasta = canastaRecibida;
     }
@@ -67,8 +72,8 @@ public class FrutasExoticas extends javax.swing.JDialog {
 
         jPanel1.setBackground(new java.awt.Color(187, 189, 99));
 
-        jPanel3.setBackground(new java.awt.Color(255, 255, 255));
-        jPanel3.setLayout(new java.awt.GridLayout());
+        jPanel3.setBackground(new java.awt.Color(239, 221, 172));
+        jPanel3.setLayout(new java.awt.GridLayout(1, 0));
 
         jLabel2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/productos png/carambolaX_80x80.png"))); // NOI18N
         jPanel3.add(jLabel2);
@@ -111,7 +116,7 @@ public class FrutasExoticas extends javax.swing.JDialog {
                 .addComponent(jPanel3, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addContainerGap())
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
-                .addContainerGap(182, Short.MAX_VALUE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addComponent(jLabel1)
                 .addGap(182, 182, 182))
         );
