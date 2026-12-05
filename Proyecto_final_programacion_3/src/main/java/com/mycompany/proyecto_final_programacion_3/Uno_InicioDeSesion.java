@@ -30,8 +30,9 @@ public class Uno_InicioDeSesion extends javax.swing.JFrame {
         if (iconoURL != null) {
             setIconImage(new ImageIcon(iconoURL).getImage());
         }
-         
+        
     }
+    
     
   /**
    * Verificación con expresiones regulares para registro de usuarios
@@ -44,26 +45,23 @@ public class Uno_InicioDeSesion extends javax.swing.JFrame {
     
     /**
      * Método de verificación
+     * @return 
      */
-    public void Verificacion(){
+    public boolean verificacion(){
         String usuario = txtUsuario.getText();
         String contrasena = new String(pswContrasena.getPassword());
         
         
             if (!PATRON_USUARIO.matcher(usuario).matches()) {
                 JOptionPane.showMessageDialog( this, "Ingrese su usuario usando solo letras del abecedario", "El usuario ingresado es invalido", JOptionPane.WARNING_MESSAGE);
-                return;
+                return false;
             }
 
             if(!PATRON_CONTRASENA.matcher(contrasena).matches()){
                 JOptionPane.showMessageDialog(this, "Ingrese una contrasena con por lo menos una letra mayuscula y un numero","Contrasena invalida", JOptionPane.WARNING_MESSAGE);
-                return;
+                return false;
             }
-               
-            Dos_tiendamain ventana = new Dos_tiendamain();
-            ventana.setVisible(true);
-
-            dispose(); 
+            return true;
 }
     
     /**
@@ -217,7 +215,13 @@ public class Uno_InicioDeSesion extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void btnRegistroActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnRegistroActionPerformed
-        Verificacion();          
+        if (verificacion()) {
+            String usuario = txtUsuario.getText().trim();
+            Dos_tiendamain ventana = new Dos_tiendamain(usuario);
+            ventana.setVisible(true);
+            ventana.setLocationRelativeTo(null);
+            dispose();
+        }       
     }//GEN-LAST:event_btnRegistroActionPerformed
 
     /**

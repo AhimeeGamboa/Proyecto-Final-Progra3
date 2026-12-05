@@ -31,7 +31,7 @@ public class Tres_canasta extends javax.swing.JFrame {
     /**
      * Creates new form Tres_canasta
      */
-    public Tres_canasta() {
+    public Tres_canasta(java.awt.Frame parent, boolean modal, Canasta canastaRecibida) {
         initComponents();
         setLocationRelativeTo(null);
         setResizable(false);
@@ -39,6 +39,16 @@ public class Tres_canasta extends javax.swing.JFrame {
         URL iconoURL =  getClass().getResource("/imagenes/Logo_1.PNG");
         if (iconoURL != null) {
             setIconImage(new ImageIcon(iconoURL).getImage());
+        }
+        
+        this.miCanasta = canastaRecibida;
+
+        cargarListaVisual();
+        
+        if (this.miCanasta != null) {
+        txtTotal.setText("$ " + this.miCanasta.obtenerTotal());
+        } else {
+        txtTotal.setText("$ 0.0");
         }
     }
 
@@ -100,10 +110,13 @@ public class Tres_canasta extends javax.swing.JFrame {
         jLabel3.setForeground(new java.awt.Color(234, 169, 63));
         jLabel3.setText("Total a pagar:");
 
+        txtTotal.addActionListener(this::txtTotalActionPerformed);
+
         btnEliminar.setText("Eliminar selección");
         btnEliminar.addActionListener(this::btnEliminarActionPerformed);
 
         btnPagar.setText("Pagar");
+        btnPagar.addActionListener(this::btnPagarActionPerformed);
 
         jScrollPane1.setViewportView(lstCompras);
 
@@ -174,8 +187,37 @@ public class Tres_canasta extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void btnEliminarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnEliminarActionPerformed
-        // TODO add your handling code here:
+        int fila = lstCompras.getSelectedIndex();
+        if (fila != -1) {
+
+            miCanasta.eliminarFruta(fila);
+            cargarListaVisual(); 
+            txtTotal.setText("$ " + miCanasta.obtenerTotal());
+            javax.swing.JOptionPane.showMessageDialog(this, "Producto removido con éxito.");
+
+        } else {
+            javax.swing.JOptionPane.showMessageDialog(this, "Por favor, selecciona una fruta de la lista para eliminarla.");
+        }
     }//GEN-LAST:event_btnEliminarActionPerformed
+
+    private void txtTotalActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtTotalActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_txtTotalActionPerformed
+
+    private void btnPagarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnPagarActionPerformed
+        String total = txtTotal.getText();
+        
+        javax.swing.JOptionPane.showMessageDialog(this, 
+        "Gracias por comprar.\nTotal: " + total, 
+        "Venta Exitosa", 
+        javax.swing.JOptionPane.INFORMATION_MESSAGE);
+    
+        if (this.miCanasta != null) {
+            this.miCanasta.vaciarCanasta();
+        }
+    
+        this.dispose();
+    }//GEN-LAST:event_btnPagarActionPerformed
 
     /**
      * @param args the command line arguments
@@ -199,7 +241,6 @@ public class Tres_canasta extends javax.swing.JFrame {
         //</editor-fold>
 
         /* Create and display the form */
-        java.awt.EventQueue.invokeLater(() -> new Tres_canasta().setVisible(true));
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables

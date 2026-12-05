@@ -16,6 +16,13 @@ public class Dos_tiendamain extends javax.swing.JFrame {
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Dos_tiendamain.class.getName());
     
+    private String usuario;
+
+    public Dos_tiendamain(String usuario) {
+        initComponents();
+        this.usuario = usuario;
+        }
+    
     private Canasta miCanasta = new Canasta();
     /**
      * Creates new form Dos_tiendamain
@@ -126,6 +133,7 @@ public class Dos_tiendamain extends javax.swing.JFrame {
         jPanel4.setBackground(new java.awt.Color(239, 204, 96));
 
         jButton2.setText("Conoce las frutas especiales");
+        jButton2.addActionListener(this::jButton2ActionPerformed);
 
         jLabel4.setIcon(new javax.swing.ImageIcon(getClass().getResource("/imagenes/kiwi.jpg"))); // NOI18N
 
@@ -223,12 +231,12 @@ public class Dos_tiendamain extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void JCanastaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JCanastaActionPerformed
-        Tres_canasta ventana = new Tres_canasta();
+        Tres_canasta ventana = new Tres_canasta(this, true, miCanasta);
         ventana.setVisible(true);
     }//GEN-LAST:event_JCanastaActionPerformed
 
     private void btnUsuarioActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnUsuarioActionPerformed
-        D_Uno_usuario ventana = new D_Uno_usuario(this, true);
+        D_Uno_usuario ventana = new D_Uno_usuario(this, true, usuario);
         ventana.setVisible(true);
     }//GEN-LAST:event_btnUsuarioActionPerformed
 
@@ -236,6 +244,11 @@ public class Dos_tiendamain extends javax.swing.JFrame {
         Frutas ventana = new Frutas(this, true, miCanasta); 
         ventana.setVisible(true);  
     }//GEN-LAST:event_JFrutasActionPerformed
+
+    private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
+        FrutasExoticas ventana = new FrutasExoticas(this, true, miCanasta); 
+        ventana.setVisible(true); 
+    }//GEN-LAST:event_jButton2ActionPerformed
 
     /**
      * @param args the command line arguments
