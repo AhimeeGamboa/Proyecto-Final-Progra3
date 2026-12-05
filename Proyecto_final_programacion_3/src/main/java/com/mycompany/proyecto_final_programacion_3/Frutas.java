@@ -53,162 +53,161 @@ public class Frutas extends javax.swing.JDialog {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        jScrollPane1 = new javax.swing.JScrollPane();
-        jPanel2 = new javax.swing.JPanel();
+        jPanel1 = new javax.swing.JPanel();
+        jPanel3 = new javax.swing.JPanel();
+        jLabel9 = new javax.swing.JLabel();
         JManzana = new javax.swing.JButton();
+        jLabel8 = new javax.swing.JLabel();
         JMango = new javax.swing.JButton();
+        jLabel6 = new javax.swing.JLabel();
         JKiwi = new javax.swing.JButton();
+        jLabel5 = new javax.swing.JLabel();
         JFresa = new javax.swing.JButton();
-        JSandia = new javax.swing.JButton();
-        JNaranja = new javax.swing.JButton();
-        JPera = new javax.swing.JButton();
+        jLabel3 = new javax.swing.JLabel();
         JBanana = new javax.swing.JButton();
+        jLabel11 = new javax.swing.JLabel();
+        JPera = new javax.swing.JButton();
+        jLabel10 = new javax.swing.JLabel();
+        JNaranja = new javax.swing.JButton();
+        jLabel12 = new javax.swing.JLabel();
+        JSandia = new javax.swing.JButton();
+        jLabel4 = new javax.swing.JLabel();
         JDurazno = new javax.swing.JButton();
+        jLabel13 = new javax.swing.JLabel();
         JUvas = new javax.swing.JButton();
+        jLabel7 = new javax.swing.JLabel();
         JLimon = new javax.swing.JButton();
+        jLabel2 = new javax.swing.JLabel();
         JAguacate = new javax.swing.JButton();
         jLabel1 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
 
-        jScrollPane1.setHorizontalScrollBarPolicy(javax.swing.ScrollPaneConstants.HORIZONTAL_SCROLLBAR_NEVER);
+        jPanel1.setBackground(new java.awt.Color(187, 189, 99));
 
-        jPanel2.setBackground(new java.awt.Color(255, 255, 255));
-        jPanel2.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0)));
+        jPanel3.setBackground(new java.awt.Color(239, 221, 172));
+        jPanel3.setLayout(new java.awt.GridLayout(3, 4, 5, 5));
 
-        JManzana.setText("Comprar");
+        jLabel9.setIcon(new javax.swing.ImageIcon(getClass().getResource("/productos png/manzanaX.png"))); // NOI18N
+        jPanel3.add(jLabel9);
+
+        JManzana.setText("Comprar manzana");
         JManzana.addActionListener(this::JManzanaActionPerformed);
+        jPanel3.add(JManzana);
 
-        JMango.setText("Comprar");
+        jLabel8.setIcon(new javax.swing.ImageIcon(getClass().getResource("/productos png/mangoX.png"))); // NOI18N
+        jPanel3.add(jLabel8);
+
+        JMango.setText("Comprar mango");
         JMango.addActionListener(this::JMangoActionPerformed);
+        jPanel3.add(JMango);
 
-        JKiwi.setText("Comprar");
+        jLabel6.setIcon(new javax.swing.ImageIcon(getClass().getResource("/productos png/kiwiX.png"))); // NOI18N
+        jPanel3.add(jLabel6);
+
+        JKiwi.setText("Comprar kiwi");
         JKiwi.addActionListener(this::JKiwiActionPerformed);
+        jPanel3.add(JKiwi);
 
-        JFresa.setText("Comprar");
+        jLabel5.setIcon(new javax.swing.ImageIcon(getClass().getResource("/productos png/fresaX.png"))); // NOI18N
+        jPanel3.add(jLabel5);
+
+        JFresa.setText("Comprar fresa");
         JFresa.addActionListener(this::JFresaActionPerformed);
+        jPanel3.add(JFresa);
 
-        JSandia.setText("Comprar");
-        JSandia.addActionListener(this::JSandiaActionPerformed);
+        jLabel3.setIcon(new javax.swing.ImageIcon(getClass().getResource("/productos png/bananaX.png"))); // NOI18N
+        jPanel3.add(jLabel3);
 
-        JNaranja.setText("Comprar");
-        JNaranja.addActionListener(this::JNaranjaActionPerformed);
-
-        JPera.setText("Comprar");
-        JPera.addActionListener(this::JPeraActionPerformed);
-
-        JBanana.setText("Comprar");
+        JBanana.setText("Comprar banana");
         JBanana.addActionListener(this::JBananaActionPerformed);
+        jPanel3.add(JBanana);
 
-        JDurazno.setText("Comprar");
+        jLabel11.setIcon(new javax.swing.ImageIcon(getClass().getResource("/productos png/peraX.png"))); // NOI18N
+        jPanel3.add(jLabel11);
+
+        JPera.setText("Comprar pera");
+        JPera.addActionListener(this::JPeraActionPerformed);
+        jPanel3.add(JPera);
+
+        jLabel10.setIcon(new javax.swing.ImageIcon(getClass().getResource("/productos png/naranjaX.png"))); // NOI18N
+        jPanel3.add(jLabel10);
+
+        JNaranja.setText("Comprar naranja");
+        JNaranja.addActionListener(this::JNaranjaActionPerformed);
+        jPanel3.add(JNaranja);
+
+        jLabel12.setIcon(new javax.swing.ImageIcon(getClass().getResource("/productos png/sandiaX.png"))); // NOI18N
+        jPanel3.add(jLabel12);
+
+        JSandia.setText("Comprar sandia");
+        JSandia.addActionListener(this::JSandiaActionPerformed);
+        jPanel3.add(JSandia);
+
+        jLabel4.setIcon(new javax.swing.ImageIcon(getClass().getResource("/productos png/duraznoX.png"))); // NOI18N
+        jPanel3.add(jLabel4);
+
+        JDurazno.setText("Comprar durazno");
         JDurazno.addActionListener(this::JDuraznoActionPerformed);
+        jPanel3.add(JDurazno);
 
-        JUvas.setText("Comprar");
+        jLabel13.setIcon(new javax.swing.ImageIcon(getClass().getResource("/productos png/uvasX.png"))); // NOI18N
+        jPanel3.add(jLabel13);
+
+        JUvas.setText("Comprar uva");
         JUvas.addActionListener(this::JUvasActionPerformed);
+        jPanel3.add(JUvas);
 
-        JLimon.setText("Comprar");
+        jLabel7.setIcon(new javax.swing.ImageIcon(getClass().getResource("/productos png/limonX.png"))); // NOI18N
+        jPanel3.add(jLabel7);
+
+        JLimon.setText("Comprar limón");
         JLimon.addActionListener(this::JLimonActionPerformed);
+        jPanel3.add(JLimon);
 
-        JAguacate.setText("Comprar");
+        jLabel2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/productos png/aguacateX.png"))); // NOI18N
+        jPanel3.add(jLabel2);
+
+        JAguacate.setText("Comprar aguacate");
         JAguacate.addActionListener(this::JAguacateActionPerformed);
+        jPanel3.add(JAguacate);
 
-        javax.swing.GroupLayout jPanel2Layout = new javax.swing.GroupLayout(jPanel2);
-        jPanel2.setLayout(jPanel2Layout);
-        jPanel2Layout.setHorizontalGroup(
-            jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel2Layout.createSequentialGroup()
-                .addGap(48, 48, 48)
-                .addComponent(JDurazno)
-                .addGap(58, 58, 58)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(jPanel2Layout.createSequentialGroup()
-                        .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                            .addGroup(jPanel2Layout.createSequentialGroup()
-                                .addComponent(JPera)
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                                .addComponent(JNaranja)
-                                .addGap(69, 69, 69)
-                                .addComponent(JSandia))
-                            .addGroup(jPanel2Layout.createSequentialGroup()
-                                .addGap(295, 295, 295)
-                                .addComponent(JAguacate)))
-                        .addGap(0, 0, Short.MAX_VALUE))
-                    .addGroup(jPanel2Layout.createSequentialGroup()
-                        .addGap(149, 149, 149)
-                        .addComponent(JKiwi)
-                        .addGap(69, 69, 69)
-                        .addComponent(JFresa)
-                        .addContainerGap(71, Short.MAX_VALUE))))
-            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel2Layout.createSequentialGroup()
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                    .addGroup(jPanel2Layout.createSequentialGroup()
-                        .addGap(183, 183, 183)
-                        .addComponent(JUvas)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                        .addComponent(JLimon))
-                    .addGroup(javax.swing.GroupLayout.Alignment.LEADING, jPanel2Layout.createSequentialGroup()
-                        .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                            .addGroup(javax.swing.GroupLayout.Alignment.LEADING, jPanel2Layout.createSequentialGroup()
-                                .addGap(43, 43, 43)
-                                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                    .addComponent(JManzana)
-                                    .addComponent(JBanana)))
-                            .addGroup(javax.swing.GroupLayout.Alignment.LEADING, jPanel2Layout.createSequentialGroup()
-                                .addGap(186, 186, 186)
-                                .addComponent(JMango)))
-                        .addGap(0, 0, Short.MAX_VALUE)))
-                .addGap(217, 217, 217))
-        );
-        jPanel2Layout.setVerticalGroup(
-            jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel2Layout.createSequentialGroup()
-                .addGap(167, 167, 167)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(JManzana, javax.swing.GroupLayout.PREFERRED_SIZE, 14, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(JKiwi, javax.swing.GroupLayout.PREFERRED_SIZE, 14, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(JFresa, javax.swing.GroupLayout.PREFERRED_SIZE, 14, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(JMango, javax.swing.GroupLayout.PREFERRED_SIZE, 14, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addGap(124, 124, 124)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(JBanana, javax.swing.GroupLayout.PREFERRED_SIZE, 14, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(JPera, javax.swing.GroupLayout.PREFERRED_SIZE, 14, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(JNaranja, javax.swing.GroupLayout.PREFERRED_SIZE, 14, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(JSandia, javax.swing.GroupLayout.PREFERRED_SIZE, 14, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 159, Short.MAX_VALUE)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(JLimon, javax.swing.GroupLayout.PREFERRED_SIZE, 14, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(JUvas, javax.swing.GroupLayout.PREFERRED_SIZE, 14, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(JDurazno, javax.swing.GroupLayout.PREFERRED_SIZE, 14, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(JAguacate, javax.swing.GroupLayout.PREFERRED_SIZE, 14, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(36, 36, 36))
-        );
-
-        jScrollPane1.setViewportView(jPanel2);
-
-        jLabel1.setFont(new java.awt.Font("Yet R", 1, 14)); // NOI18N
+        jLabel1.setFont(new java.awt.Font("Stencil", 1, 18)); // NOI18N
+        jLabel1.setForeground(new java.awt.Color(236, 119, 98));
         jLabel1.setText("Catalogo");
+
+        javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
+        jPanel1.setLayout(jPanel1Layout);
+        jPanel1Layout.setHorizontalGroup(
+            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanel1Layout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(jPanel3, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addGroup(jPanel1Layout.createSequentialGroup()
+                        .addComponent(jLabel1)
+                        .addGap(0, 0, Short.MAX_VALUE)))
+                .addContainerGap())
+        );
+        jPanel1Layout.setVerticalGroup(
+            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanel1Layout.createSequentialGroup()
+                .addGap(19, 19, 19)
+                .addComponent(jLabel1)
+                .addGap(18, 18, 18)
+                .addComponent(jPanel3, javax.swing.GroupLayout.DEFAULT_SIZE, 483, Short.MAX_VALUE)
+                .addContainerGap())
+        );
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 630, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(0, 0, Short.MAX_VALUE))
-            .addGroup(layout.createSequentialGroup()
-                .addGap(276, 276, 276)
-                .addComponent(jLabel1)
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+            .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(layout.createSequentialGroup()
-                .addGap(17, 17, 17)
-                .addComponent(jLabel1)
-                .addGap(18, 18, 18)
-                .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 532, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap())
+            .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
         );
 
         pack();
@@ -293,7 +292,19 @@ public class Frutas extends javax.swing.JDialog {
     private javax.swing.JButton JSandia;
     private javax.swing.JButton JUvas;
     private javax.swing.JLabel jLabel1;
-    private javax.swing.JPanel jPanel2;
-    private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JLabel jLabel10;
+    private javax.swing.JLabel jLabel11;
+    private javax.swing.JLabel jLabel12;
+    private javax.swing.JLabel jLabel13;
+    private javax.swing.JLabel jLabel2;
+    private javax.swing.JLabel jLabel3;
+    private javax.swing.JLabel jLabel4;
+    private javax.swing.JLabel jLabel5;
+    private javax.swing.JLabel jLabel6;
+    private javax.swing.JLabel jLabel7;
+    private javax.swing.JLabel jLabel8;
+    private javax.swing.JLabel jLabel9;
+    private javax.swing.JPanel jPanel1;
+    private javax.swing.JPanel jPanel3;
     // End of variables declaration//GEN-END:variables
 }
