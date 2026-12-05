@@ -45,7 +45,7 @@ public class TemporizadorPromocion extends Thread {
     }
 
     private void cuentaRegresiva() throws InterruptedException {
-        for (int segundos = 120; segundos > 0 && ejecutando; segundos--) {
+        for (int segundos = 60; segundos > 0 && ejecutando; segundos--) {
 
             estado.setSegundosRestantes(segundos);
 
