@@ -8,6 +8,6 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>25</maven.compiler.release>
-        <exec.mainClass>com.mycompany.proyecto_final_programacion_3.Proyecto_final_programacion_3</exec.mainClass>
+        <exec.mainClass>com.mycompany.proyecto_final_programacion_3.Dos_tiendamain</exec.mainClass>
     </properties>
 </project>

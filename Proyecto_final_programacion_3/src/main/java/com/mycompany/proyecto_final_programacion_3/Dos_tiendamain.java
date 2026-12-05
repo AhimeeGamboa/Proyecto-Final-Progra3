@@ -7,6 +7,9 @@ package com.mycompany.proyecto_final_programacion_3;
 import Clases.Canasta;
 import java.net.URL;
 import javax.swing.ImageIcon;
+import Clases.EstadoPromocion;
+import Clases.TemporizadorPromocion;
+import Clases.ActualizadorInterfaz;
 
 /**
  *
@@ -17,25 +20,52 @@ public class Dos_tiendamain extends javax.swing.JFrame {
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Dos_tiendamain.class.getName());
     
     private String usuario;
+    private EstadoPromocion estadoPromocion;
+    private TemporizadorPromocion temporizador;
+    private Thread hiloInterfaz;
+    private ActualizadorInterfaz actualizador;
 
-    public Dos_tiendamain(String usuario) {
-        initComponents();
-        this.usuario = usuario;
-        }
     
     private Canasta miCanasta = new Canasta();
     /**
      * Creates new form Dos_tiendamain
      */
     public Dos_tiendamain() {
+        this("");
+    }
+    
+    private void iniciarHilos() {
+        estadoPromocion = new EstadoPromocion();
+        temporizador = new TemporizadorPromocion(estadoPromocion);
+        actualizador = new ActualizadorInterfaz(
+            txtCronometro,
+            estadoPromocion
+        );
+
+        hiloInterfaz = new Thread(actualizador);
+        temporizador.start();
+        hiloInterfaz.start();
+        addWindowListener(new java.awt.event.WindowAdapter() {
+        @Override
+        public void windowClosing(java.awt.event.WindowEvent e) {
+            temporizador.detener();
+            actualizador.detener();
+            hiloInterfaz.interrupt();
+        }
+    });
+    }
+    
+    public Dos_tiendamain(String usuario) {
         initComponents();
+        this.usuario = usuario;
         setLocationRelativeTo(null);
         setResizable(false);
         setTitle("Inicio de la tienda");
-        URL iconoURL =  getClass().getResource("/imagenes/Logo_1.PNG");
+        URL iconoURL = getClass().getResource("/imagenes/Logo_1.PNG");
         if (iconoURL != null) {
             setIconImage(new ImageIcon(iconoURL).getImage());
         }
+        iniciarHilos();
     }
 
     /**
@@ -52,6 +82,7 @@ public class Dos_tiendamain extends javax.swing.JFrame {
         jLabel1 = new javax.swing.JLabel();
         btnUsuario = new javax.swing.JButton();
         jLabel2 = new javax.swing.JLabel();
+        txtCronometro = new javax.swing.JTextField();
         jPanel3 = new javax.swing.JPanel();
         JFrutas = new javax.swing.JButton();
         jLabel3 = new javax.swing.JLabel();
@@ -86,6 +117,8 @@ public class Dos_tiendamain extends javax.swing.JFrame {
                 .addGap(28, 28, 28)
                 .addComponent(jLabel1)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(txtCronometro, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(btnUsuario)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(jLabel2, javax.swing.GroupLayout.PREFERRED_SIZE, 27, javax.swing.GroupLayout.PREFERRED_SIZE)
@@ -98,7 +131,8 @@ public class Dos_tiendamain extends javax.swing.JFrame {
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(jLabel1)
                     .addComponent(btnUsuario)
-                    .addComponent(jLabel2))
+                    .addComponent(jLabel2)
+                    .addComponent(txtCronometro, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(20, 20, 20))
         );
 
@@ -231,7 +265,9 @@ public class Dos_tiendamain extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void JCanastaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JCanastaActionPerformed
-        Tres_canasta ventana = new Tres_canasta(this, true, miCanasta);
+            Tres_canasta ventana = new Tres_canasta(
+        this, true, miCanasta, estadoPromocion
+    );
         ventana.setVisible(true);
     }//GEN-LAST:event_JCanastaActionPerformed
 
@@ -290,5 +326,6 @@ public class Dos_tiendamain extends javax.swing.JFrame {
     private javax.swing.JPanel jPanel3;
     private javax.swing.JPanel jPanel4;
     private javax.swing.JPanel jPanel5;
+    private javax.swing.JTextField txtCronometro;
     // End of variables declaration//GEN-END:variables
 }

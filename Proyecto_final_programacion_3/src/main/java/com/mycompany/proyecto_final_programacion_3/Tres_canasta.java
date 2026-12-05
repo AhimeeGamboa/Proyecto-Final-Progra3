@@ -8,7 +8,7 @@ import Clases.Canasta;
 import Clases.Fruta;
 import java.net.URL;
 import javax.swing.ImageIcon;
-
+import Clases.EstadoPromocion;
 
 /**
  *
@@ -18,6 +18,7 @@ public class Tres_canasta extends javax.swing.JFrame {
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Tres_canasta.class.getName());
     private Canasta miCanasta;
+    private EstadoPromocion estadoPromocion;
     
     private void cargarListaVisual() {
         if (this.miCanasta != null) {   
@@ -31,7 +32,7 @@ public class Tres_canasta extends javax.swing.JFrame {
     /**
      * Creates new form Tres_canasta
      */
-    public Tres_canasta(java.awt.Frame parent, boolean modal, Canasta canastaRecibida) {
+    public Tres_canasta(java.awt.Frame parent, boolean modal, Canasta canastaRecibida, EstadoPromocion estadoPromocion) {
         initComponents();
         setLocationRelativeTo(null);
         setResizable(false);
@@ -42,6 +43,7 @@ public class Tres_canasta extends javax.swing.JFrame {
         }
         
         this.miCanasta = canastaRecibida;
+        this.estadoPromocion = estadoPromocion;
 
         cargarListaVisual();
         
@@ -73,7 +75,7 @@ public class Tres_canasta extends javax.swing.JFrame {
         jScrollPane1 = new javax.swing.JScrollPane();
         lstCompras = new javax.swing.JList<>();
 
-        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
 
         jPanel1.setBackground(new java.awt.Color(239, 221, 172));
 
@@ -205,17 +207,35 @@ public class Tres_canasta extends javax.swing.JFrame {
     }//GEN-LAST:event_txtTotalActionPerformed
 
     private void btnPagarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnPagarActionPerformed
-        String total = txtTotal.getText();
-        
-        javax.swing.JOptionPane.showMessageDialog(this, 
-        "Gracias por comprar.\nTotal: " + total, 
-        "Venta Exitosa", 
-        javax.swing.JOptionPane.INFORMATION_MESSAGE);
-    
-        if (this.miCanasta != null) {
-            this.miCanasta.vaciarCanasta();
-        }
-    
+        double total = Double.parseDouble(
+        txtTotal.getText().replace("$", "").trim()
+    );
+
+    String mensaje;
+
+    if (estadoPromocion.estaActiva()) {
+        double descuento = total * 0.20;
+        double totalFinal = total - descuento;
+
+        mensaje = "¡Promoción aplicada! 20% de descuento.\n"
+                + "Subtotal: $" + String.format("%.2f", total) + "\n"
+                + "Descuento: $" + String.format("%.2f", descuento) + "\n"
+                + "Total a pagar: $" + String.format("%.2f", totalFinal);
+    } else {
+        mensaje = "Gracias por comprar.\n"
+                + "Total: $" + String.format("%.2f", total);
+    }
+
+    javax.swing.JOptionPane.showMessageDialog(
+        this,
+        mensaje,
+        "Venta Exitosa",
+        javax.swing.JOptionPane.INFORMATION_MESSAGE
+    );
+
+    if (this.miCanasta != null) {
+        this.miCanasta.vaciarCanasta();
+    }
         this.dispose();
     }//GEN-LAST:event_btnPagarActionPerformed
 
