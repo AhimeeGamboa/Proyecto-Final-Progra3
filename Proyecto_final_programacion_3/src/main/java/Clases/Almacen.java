@@ -7,7 +7,7 @@ public class Almacen {
     /**
  * Centraliza el acceso al archivo donde se almacenan los registros de frutas.
  *
- * @author celia & Fernando
+ * @author celia y Fernando
  */
     
     private Almacen() {

@@ -4,7 +4,7 @@ package Clases;
  * Representa una fruta disponible en el sistema de gestión de la tienda.
  * Almacena su identificador, nombre, precio y estado de actividad.
  *
- * @author Celia & Fernando
+ * @author Celia y Fernando
  */
 public class Fruta {
 

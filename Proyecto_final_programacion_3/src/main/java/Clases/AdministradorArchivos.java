@@ -9,7 +9,7 @@ import java.nio.file.StandardCopyOption;
 /**
  * Proporciona métodos para crear carpetas, copiar, mover y eliminar archivos.
  *
- * @author celia & Fernando
+ * @author celia y Fernando
  */
 
 public class AdministradorArchivos {

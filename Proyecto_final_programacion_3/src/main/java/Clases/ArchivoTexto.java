@@ -12,7 +12,7 @@ import java.util.List;
 /**
  * Permite exportar e importar información de frutas mediante archivos de texto.
  *
- * @author celia & Fernando 
+ * @author celia y Fernando 
  */
 
 public class ArchivoTexto {

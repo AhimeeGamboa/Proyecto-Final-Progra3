@@ -14,7 +14,7 @@ import java.awt.Color;
  * Actualiza visualmente el cronómetro de la promoción,
  * mostrando el tiempo restante y los cambios de estado.
  *
- * @author celia & Fernando
+ * @author celia y Fernando
  */
 
 public class ActualizadorInterfaz implements Runnable {

@@ -5,7 +5,7 @@ import java.util.regex.Pattern;
 /**
  * Contiene patrones y métodos para validar nombres, precios y carpetas.
  *
- * @author celia & Fernando
+ * @author celia y Fernando
  */
 
 public class Validador {

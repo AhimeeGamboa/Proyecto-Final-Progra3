@@ -9,7 +9,7 @@ package Clases;
  * Almacena y controla el estado de una promoción,
  * incluyendo su activación, duración y finalización.
  *
- * @author celia & Fernando
+ * @author celia y Fernando
  */ 
 
 public class EstadoPromocion {

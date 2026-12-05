@@ -127,12 +127,6 @@ public class D_Uno_usuario extends javax.swing.JDialog {
         System.exit(0);
     }//GEN-LAST:event_btnCerrarActionPerformed
 
-
-    
-    /**
-     * @param args the command line arguments
-     */
-
     // Variables declaration - do not modify//GEN-BEGIN:variables
     public javax.swing.JLabel USERName;
     private javax.swing.JButton btnCerrar;

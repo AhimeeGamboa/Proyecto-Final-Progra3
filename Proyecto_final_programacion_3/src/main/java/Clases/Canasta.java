@@ -10,7 +10,7 @@ import java.util.ArrayList;
 // * Administra las frutas seleccionadas por el usuario,
 // * permitiendo agregarlas, eliminarlas y calcular el total.
 // *
-// * @author Celia & Fernando
+// * @author Celia y Fernando
 // **
 
 public class Canasta {

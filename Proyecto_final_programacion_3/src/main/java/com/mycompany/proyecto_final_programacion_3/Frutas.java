@@ -278,11 +278,6 @@ public class Frutas extends javax.swing.JDialog {
         JOptionPane.showMessageDialog(this, "Aguacate agregada a la canasta");
     }//GEN-LAST:event_JAguacateActionPerformed
 
-    /**
-     * @param args the command line arguments
-     */
-    
-
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton JAguacate;
     private javax.swing.JButton JBanana;
